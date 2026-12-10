@@ -15,7 +15,35 @@ public sealed class ItemStorage7SM : IItemStorage
         080, 081, 082, 083, 084, 085, 086, 087, 088, 089,
         090, 091, 092, 093, 094, 099,
         100, 101, 102, 103, 104, 105, 106, 107, 108, 109,
-        110, 111, 112, 116, 117, 118, 119,
+        110, 111, 112,
+
+        
+        //Covert Cloak
+        113,
+        //Loaded Dice
+        114,
+        //Umbrella Tree
+        115,
+
+
+
+
+        116, 117, 118, 119,
+
+        
+        //Frost Orb
+        120,
+        //Spark Orb
+        121,
+        124, //Radiant Cloak
+        125, //Hallucinatory Map
+
+
+
+         128, 129, 130, 131, 132, 133, 134,
+
+
+
         135, 136, 137,
         213, 214, 215, 217, 218, 219,
         220, 221, 222, 223, 224, 225, 226, 227, 228, 229,
@@ -30,8 +58,53 @@ public sealed class ItemStorage7SM : IItemStorage
         310, 311, 312, 313, 314, 315, 316, 317, 318, 319,
         320, 321, 322, 323, 324, 325, 326, 327,
 
+        
+
+        //Throat Spray
+        426,
+
+
+        428, //Laprasite
+
         492, 493, 494, 495, 496, 497, 498,
-        499, 534, 535, 537, 538, 539,
+        499,
+
+
+
+
+        505, 506, 507, //Tart, Sweet, Syrupy Apple
+
+
+        //Galarica Cuff
+        //Galarica Wreath
+        //Greninjite
+        //Floettite
+
+        508,
+        509,
+        510,
+        511,
+
+        //Cracked Pot
+        //Chipped Pot
+
+        512,
+        513,
+
+        //Strawberry Sweet, Berry Sweet, Love Sweet, Star Sweet, Clover Sweet, Flower Sweet, Ribbon Sweet, Scroll of Darkness, Scroll of Waters, Rusted Sword, Rusted Shield, Reins of Unity, Cream Reswirler
+        514, 515, 516, 517, 518, 519, 520, 521, 522, 523, 524, 525, 526,
+
+        527, 528, //Falinksite, Eternasite
+
+
+
+
+
+
+
+
+
+        534, 535, 537, 538, 539,
         540, 541, 542, 543, 544, 545, 546, 547, 548, 549,
         550, 551, 552, 553, 554, 555, 556, 557, 558, 559,
         560, 561, 562, 563, 564,
@@ -50,66 +123,33 @@ public sealed class ItemStorage7SM : IItemStorage
                   752, 753, 754, 755, 756, 757, 758, 759,
         760, 761, 762, 763, 764,           767, 768, 769,
         770,
-        795, 796, 844, 846, 849,
-             851,      853, 854, 855, 856,           879,
-        880, 881, 882,
-        883, 884, 904, 905, 906, 907, 908, 909, 910, 911, 912, 913, 914, 915, 916, 917, 918, 919, 920,
+        795, 796, 838, 839, 840, 841,  844, 846, 849,
+             851,      853, 854, 855, 856,           
+        
 
 
 
 
         
 
-        //Covert Cloak
-        113,
-        //Loaded Dice
-        114,
-        //Umbrella Tree
-        115,
 
-        //Throat Spray
-        426,
-        //Frost Orb
-        120,
-        //Spark Orb
-        121,
-        124, //Radiant Cloak
-        125, //Hallucinatory Map
+       860, 862, 863, 864, 865, 866, 867, 868, 869, 870, 871, 872, 873, 874,
+        875, 876, 877, 
+
+         878, //Raichunite X,
+
+       879,
+        880, 881, 882, 883, 884,  885, 886, 887, 888, 889, 890, 891,
 
 
-        128, 129, 130, 131, 132, 133, 134, 428, 838, 839, 840, 841, 860, 862, 863, 864, 865, 866, 867, 868, 869, 870, 871, 872, 873, 874, 875, 876, 877, 885, 886, 887, 888, 889, 890, 891, //Kinglerite, Vikavoltinite, Togekissite, Flygonite, Laprasite, Chesnaughtite, Delphoxite, Butterfrinite, Victreebelite, Aurorite, Aegislashite, Golurkite, Dragoninite, Snorlaxite, Salazzlite, Tyrantrumite, Magearnite, Chandelurite, Chimechite, Clefablite, Feraligite, Skarmorite, Froslassite, Garbodorite, Meganiumite, Machampinite, Lurantinite, Araquanite, Cherriminite, Ribombinite, Crabominite, Drampanite, Excadrite, Emboarite, Hawluchanite, Meowsticite, Starminite
-
-        878, 892, //Raichunite X, Raichunite Y
+        892, //Raichunite Y
 
         897, 900, 894, 898, 899, 896, 901, 895, //Dragalgite, Eelektrossite, Gumshoosinite, Malamarite, Pyroarite, Scolipite, Scraftinite, Staraptite
         902, //Barbaricite
         903,//Ability Shield
 
+        904, 905, 906, 907, 908, 909, 910, 911, 912, 913, 914, 915, 916, 917, 918, 919, 920,
 
-        505, 506, 507, //Tart, Sweet, Syrupy Apple
-
-
-        //Galarica Cuff
-        //Galarica Wreath
-        //Greninjite
-        //Floettite
-
-        508, 
-        509,
-        510,
-        511,
-
-        //Cracked Pot
-        //Chipped Pot
-
-        512,
-        513,
-
-        //Strawberry Sweet, Berry Sweet, Love Sweet, Star Sweet, Clover Sweet, Flower Sweet, Ribbon Sweet, Scroll of Darkness, Scroll of Waters, Rusted Sword, Rusted Shield, Reins of Unity, Cream Reswirler
-        514, 515, 516, 517, 518, 519, 520, 521, 522, 523, 524, 525, 526,
-
-
-        527, 528, //Falinksite, Eternasite
 
 
         981, 982, 983, 984, 985, 986, 987, 988, 989, 990, 991, 992, 993, 994, 995, //Black Augurite, Peat Block, Bog Iron, Leader's Crest, Cursed Scroll, Coin Purse, Auspicious Armor, Malicious Armor, Unremarkable Teacup, Masterpiece Teacup, Teal Mask, Wellspring Mask, Hearthflame Mask, Cornerstone Mask, Metal Alloy
@@ -139,10 +179,11 @@ public sealed class ItemStorage7SM : IItemStorage
         398, 399, 400, 401, 402, 403, 404, 405, 406, 407,
         408, 409, 410, 411, 412, 413, 414, 415, 416, 417,
         418, 419, // 01-92
+        
+        420, 421, 422, 423, 424, 425, //101-106
 
         618, 619, 620, // 93-95
         690, 691, 692, 693, 694, // 96-100
-        420, 421, 422, 423, 424, 425, //101-106
         737, //107
         960, 961, 962, 963, 964, 965, 966, 967,// 108-115
         968, 969, 970, 971, 972, 973, 974, 975, 976, 977, 978, 979, 980, //TM116, TM117, TM118, TM119, TM120, TM121, TM122, TM123, TM124, TM125, TM126, TM127, TM128
@@ -157,7 +198,7 @@ public sealed class ItemStorage7SM : IItemStorage
     internal static ReadOnlySpan<ushort> Pouch_Medicine_SM =>
     [
         17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 65, 66, 67, 134,
-        504, 565, 566, 567, 568, 569, 570, 591, 645, 708, 709,571,
+        504, 565, 566, 567, 568, 569, 570, 571, 591, 645, 708, 709,
         852,
     ];
 
@@ -271,6 +312,7 @@ public sealed class ItemStorage7SM : IItemStorage
 
     public bool IsLegal(InventoryType type, int itemIndex, int itemCount)
     {
+
         if (type is InventoryType.KeyItems or InventoryType.ZCrystals)
             return true;
 
