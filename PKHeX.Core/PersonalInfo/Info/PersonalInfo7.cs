@@ -40,6 +40,9 @@ public sealed class PersonalInfo7(byte[] Data)
     public override byte EXPGrowth { get => Data[0x15]; set => Data[0x15] = value; }
     public override int EggGroup1 { get => Data[0x16]; set => Data[0x16] = (byte)value; }
     public override int EggGroup2 { get => Data[0x17]; set => Data[0x17] = (byte)value; }
+
+
+    /*
     public int Ability1
     {
         get => Data[0x18] | (Data[0x53] << 8);
@@ -65,6 +68,40 @@ public sealed class PersonalInfo7(byte[] Data)
     public int AbilityH
     {
         get => Data[0x1A] | (Data[0x1F] << 8);
+
+        set
+        {
+            Data[0x18] = (byte)value;
+            Data[0x1F] = (byte)(value >> 8);
+        }
+
+    }*/
+
+    public int Ability1
+    {
+        get => Data[0x18] | ((Data[0x52] & 2) << 7);
+
+        set
+        {
+            Data[0x18] = (byte)value;
+            Data[0x53] = (byte)(value >> 8);
+        }
+
+    }
+    public int Ability2
+    {
+        get => Data[0x19] | ((Data[0x52] & 4) << 6);
+
+        set
+        {
+            Data[0x18] = (byte)value;
+            Data[0x1E] = (byte)(value >> 8);
+        }
+
+    }
+    public int AbilityH
+    {
+        get => Data[0x1A] | ((Data[0x52] & 8) << 5);
 
         set
         {

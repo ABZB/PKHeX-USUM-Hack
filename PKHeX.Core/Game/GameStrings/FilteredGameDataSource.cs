@@ -116,6 +116,7 @@ public sealed class FilteredGameDataSource
         var suffixes = AbilityIndexSuffixes;
         for (int i = 0; i < list.Length; i++)
         {
+
             var ability = pi.GetAbilityAtIndex(i);
             var suffix = suffixes[i];
             var display = $"{alist[ability]} ({suffix})";

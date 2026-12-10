@@ -39,8 +39,8 @@ public static class FormConverter
             <= Legal.MaxSpeciesID_4 => GetFormsGen4(species, types, forms, generation),
             <= Legal.MaxSpeciesID_5 => GetFormsGen5(species, types, forms, generation),
             <= Legal.MaxSpeciesID_6 => GetFormsGen6(species, types, forms, genders, generation),
-            <= 807 => GetFormsGen7(species, types, forms, generation),
-            <= Legal.MaxSpeciesID_8a => GetFormsGen8(species, generation, types, forms, genders),
+            <= 809 => GetFormsGen7(species, types, forms, generation),
+            <= 905 => GetFormsGen8(species, generation, types, forms, genders),
             _ => GetFormsGen9(species, generation, types, forms, genders),
         };
     }
@@ -101,14 +101,18 @@ public static class FormConverter
                 forms[Mega_Y],
             ],
 
+            Farfetchd => [
+                forms[Kantonian],
+                forms[Mega],
+                forms[Galarian]
+                ],
 
 
             Slowbro when generation >= 7 => GetFormsGalarSlowbro(types, forms),
             Weezing or Ponyta or Rapidash or MrMime or Articuno or Zapdos or Moltres when generation >= 7 => GetFormsGalar(types, forms),
-            Slowpoke or Farfetchd when generation >= 7 => GetFormsGalar(types, forms),
+            Slowpoke when generation >= 7 => GetFormsGalar(types, forms),
             Growlithe or Arcanine or Voltorb or Electrode when generation >= 7 => GetFormsHisui(species, generation, types, forms),
             Tauros => GetFormsPaldea(species, types, forms),
-            Diglett or Dugtrio or Tentacool or Tentacruel when generation >= 7 => GetFormsConvergent(types, forms),
 
             Onix when generation >= 7 => GetFormsCrystal(types, forms),
             Wigglytuff when generation >= 7 => GetFormsParadox(species, types, forms),
@@ -201,6 +205,10 @@ public static class FormConverter
     {
         return (Species)species switch
         {
+            Hariyama => [
+                types[0], // Normal
+                forms[ParadoxFuture],
+            ],
 
             Salamence => [
                 types[0],
@@ -276,6 +284,10 @@ public static class FormConverter
             Staraptor => [
                 types[0],
                 forms[Mega],
+            ],
+            Mismagius => [
+                types[0], // Normal
+                forms[ParadoxAncient],
             ],
             Rotom => [
                 types[0], // Normal
@@ -677,6 +689,10 @@ public static class FormConverter
     {
         return (Species)species switch
         {
+            Arboliva => [
+                forms[Restful_Tree],
+                forms[Well_Oiled]
+            ],
             Oinkologne => [
                 genders[000], // Male
                 genders[001], // Female
@@ -987,7 +1003,7 @@ public static class FormConverter
         362 or 376 or 384 or 428 or 475 or 531 or 719
 
         //USUMABZB
-        or 12 or 68 or 83 or 99 or 131 or 133 or 143 or 225 or 277 or 330 or 468 or
+        or 12 or 68 or 99 or 131 or 133 or 143 or 225 or 277 or 330 or 468 or
         478 or 479 or 483 or 484 or 569 or 652 or 655 or 697 or 699 or 790 or 791 or
         68 or 740 or 780 or 530 or 701 or 121 or 699
 
@@ -1054,14 +1070,6 @@ public static class FormConverter
     }
     
 
-    private static string[] GetFormsConvergent(IReadOnlyList<string> types, IReadOnlyList<string> forms)
-    {
-        return
-        [
-            types[0], // Normal
-            forms[Convergent], // Convergent
-        ];
-    }
     
 
     private static string[] GetFormsDeltaHolon(IReadOnlyList<string> types, IReadOnlyList<string> forms)
@@ -1272,7 +1280,8 @@ public static class FormConverter
     private const int Curly_Mega = 1168;
     private const int Droopy_Mega = 1169;
     private const int Stretchy_Mega = 1170;
-
+    private const int Restful_Tree = 1171;
+    private const int Well_Oiled = 1172;
 
 
     private const int Sandy = 906;

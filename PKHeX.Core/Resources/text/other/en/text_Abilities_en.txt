@@ -1,4 +1,4 @@
----
+—
 Stench
 Drizzle
 Speed Boost
@@ -255,7 +255,7 @@ Perish Body
 Wandering Spirit
 Gorilla Tactics
 Neutralizing Gas
-Steam Engine
+Pastel Veil
 Hunger Switch
 Quick Draw
 Unseen Fist
@@ -299,10 +299,10 @@ Earth Eater
 Costar
 Hospitality
 Mind's Eye
-Embody Aspect
-Embody Aspect
-Embody Aspect
-Embody Aspect
+Teal Aspect
+Spring Aspect
+Hearth Aspect
+Stone Aspect
 Toxic Chain
 Supersweet Syrup
 Tera Shift
@@ -312,13 +312,12 @@ Poison Puppeteer
 Piercing Drill
 Dragonize
 Eelevate
-314
+Special Order
 315
 Fire Mane
 317
 Spicy Spray
 Aura Guard
-x
-x
-x
-x
+320
+Dragadapt
+Spirit Oil

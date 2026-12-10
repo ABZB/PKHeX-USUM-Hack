@@ -92,7 +92,7 @@ public sealed class PK7 : G6PKM, IRibbonSetEvent3, IRibbonSetEvent4, IRibbonSetC
         get => (Data[0x14] | (Data[0x3B] << 8));
         set
         {
-            Data[0x14] = (byte)value;
+            Data[0x14] = (byte)(value & 0xFF);
             Data[0x3B] = (byte)(value >> 8);
         }
 

@@ -822,8 +822,8 @@ Glacial Lance
 Astral Barrage
 Dynamax Cannon
 Court Change
-T-824
-T-825
+Oil Spritz
+Rustle Crash
 T-826
 T-827
 Psyshield Bash
