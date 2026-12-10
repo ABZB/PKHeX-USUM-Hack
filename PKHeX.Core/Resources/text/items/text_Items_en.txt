@@ -326,116 +326,116 @@ Dubious Disc
 Reaper Cloth
 Razor Claw
 Razor Fang
-TM001
-TM002
-TM003
-TM004
-TM005
-TM006
-TM007
-TM008
-TM009
-TM010
-TM011
-TM012
-TM013
-TM014
-TM015
-TM016
-TM017
-TM018
-TM019
-TM020
-TM021
-TM022
-TM023
-TM024
-TM025
-TM026
-TM027
-TM028
-TM029
-TM030
-TM031
-TM032
-TM033
-TM034
-TM035
-TM036
-TM037
-TM038
-TM039
-TM040
-TM041
-TM042
-TM043
-TM044
-TM045
-TM046
-TM047
-TM048
-TM049
-TM050
-TM051
-TM052
-TM053
-TM054
-TM055
-TM056
-TM057
-TM058
-TM059
-TM060
-TM061
-TM062
-TM063
-TM064
-TM065
-TM066
-TM067
-TM068
-TM069
-TM070
-TM071
-TM072
-TM073
-TM074
-TM075
-TM076
-TM077
-TM078
-TM079
-TM080
-TM081
-TM082
-TM083
-TM084
-TM085
-TM086
-TM087
-TM088
-TM089
-TM090
-TM091
-TM092
-TM101
-TM102
-TM103
-TM104
-TM105
-TM106
+TM001: Taunt
+TM002: Dragon Claw
+TM003: Psyshock
+TM004: Calm Mind
+TM005: Roar
+TM006: Toxic
+TM007: Hail
+TM008: Bulk Up
+TM009: Cross Poison
+TM010: Hidden Power
+TM011: Sunny Day
+TM012: Endeavor
+TM013: Ice Beam
+TM014: Blizzard
+TM015: Hyper Beam
+TM016: Light Screen
+TM017: Protect
+TM018: Rain Dance
+TM019: Roost
+TM020: Dragon Pulse
+TM021: Electroweb
+TM022: Solar Beam
+TM023: Zen Headbutt
+TM024: Charge Beam
+TM025: Thunder
+TM026: Earthquake
+TM027: Return
+TM028: Flame Wheel
+TM029: Psychic
+TM030: Shadow Ball
+TM031: Brick Break
+TM032: Double Team
+TM033: Reflect
+TM034: Acid Wave
+TM035: Flamethrower
+TM036: Sludge Bomb
+TM037: Sandstorm
+TM038: Fire Blast
+TM039: Rock Slide
+TM040: Seed Bomb
+TM041: Earth Power
+TM042: Facade
+TM043: Flame Charge
+TM044: Rest
+TM045: Rapid Spin
+TM046: Thief
+TM047: Icicle Crash
+TM048: Solar Blade
+TM049: Silver Wind
+TM050: Overheat
+TM051: Steel Wing
+TM052: Throat Chop
+TM053: Energy Ball
+TM054: False Swipe
+TM055: Scald
+TM056: Drain Punch
+TM057: Thunderbolt
+TM058: Air Cutter
+TM059: Gastro Acid
+TM060: Body Slam
+TM061: Will-O-Wisp
+TM062: Acrobatics
+TM063: Adamantine Chain
+TM064: Dazzling Gleam
+TM065: Shadow Claw
+TM066: Payback
+TM067: Smart Strike
+TM068: Giga Impact
+TM069: Rock Polish
+TM070: Aurora Veil
+TM071: Stone Edge
+TM072: Volt Switch
+TM073: Thunder Wave
+TM074: Gyro Ball
+TM075: Mirror Shot
+TM076: Fly
+TM077: Psych Up
+TM078: Dig
+TM079: Parting Shot
+TM080: Power Gem
+TM081: Play Rough
+TM082: Dragon Tail
+TM083: U-turn
+TM084: Leaf Storm
+TM085: Dark Pulse
+TM086: Fire Lash
+TM087: Liquidation
+TM088: Sleep Talk
+TM089: Parabolic Charge
+TM090: Substitute
+TM091: Pain Split
+TM092: Trick Room
+TM101: Flap Away
+TM102: Chilly Reception
+TM103: Bullet Seed
+TM104: Icicle Spear
+TM105: Ultima Cannon
+TM106: Thunder Fang
 Throat Spray
 Butterfrinite
 Virizium U
 Virizium Z
-Rule Book
-Poké Radar
-Point Card
-Journal
-Seal Case
-Fashion Case
-Seal Bag
-Pal Pad
+Booster Energy
+Scovillainite
+Glimmoranite
+Baxcalibrite
+Golisopite
+Slowkingite
+Tatsugirinite
+Heatranite
 Works Key
 Old Charm
 Galactic Key
@@ -527,9 +527,9 @@ Reins of Unity
 Cream Reswirler
 Falinksite
 Eternasite
-Data Card 25
-Data Card 26
-Data Card 27
+Lucarionite Z
+Garchompite Z
+Absolite Z
 Jade Orb
 Lock Capsule
 Red Orb
@@ -616,9 +616,9 @@ Reset Urge
 Dire Hit 3
 Light Stone
 Dark Stone
-TM093
-TM094
-TM095
+TM093: Wild Charge
+TM094: Electro Ball
+TM095: Snarl
 Xtransceiver
 God Stone
 Gram 1
@@ -688,11 +688,11 @@ Roseli Berry
 Kee Berry
 Maranga Berry
 Sprinklotad
-TM096
-TM097
-TM098
-TM099
-TM100
+TM096: Freeze-Dry
+TM097: Skull Bash
+TM098: Triple Flutter
+TM099: Snatch
+TM100: Aura Sphere
 Power Plant Pass
 Mega Ring
 Intriguing Stone
@@ -735,7 +735,7 @@ Key to Room 6
 Storage Key
 Devon Scope
 S.S. Ticket
-TM107
+TM107: Ice Fang
 Devon Scuba Gear
 Contest Costume
 Contest Costume
@@ -901,7 +901,7 @@ Scolipite
 Scraftinite
 Staraptite
 Barbaricite
-???
+Ability Shield
 Fighting Memory
 Flying Memory
 Poison Memory
@@ -958,27 +958,27 @@ Roto HP Restore
 Roto PP Restore
 Roto Boost
 Roto Catch
-TM108
-TM109
-TM110
-TM111
-TM112
-TM113
-TM114
-TM115
-TM116
-TM117
-TM118
-TM119
-TM120
-TM121
-TM122
-TM123
-TM124
-TM125
-TM126
-TM127
-TM128
+TM108: Fire Fang
+TM109: Hydro Pump
+TM110: Pollen Puff
+TM111: Body Press
+TM112: Meteor Beam
+TM113: Ice Spinner
+TM114: Poltergeist
+TM115: Hurricane
+TM116: Aqua Fang
+TM117: Burning Jealousy
+TM118: Lash Out
+TM119: Coaching
+TM120: Dual Wingbeat
+TM121: Expanding Force
+TM122: Flip Turn
+TM123: Grassy Glide
+TM124: Rising Voltage
+TM125: Skitter Smack
+TM126: Steel Beam
+TM127: Acid Spray
+TM128: Aerial Ace
 Black Augurite
 Peat Block
 Bog Iron
@@ -994,127 +994,127 @@ Wellspring Mask
 Hearthflame Mask
 Cornerstone Mask
 Metal Alloy
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
+-
+-
+-
+-
+TM129: Agility
+TM130: Air Slash
+TM131: Alluring Voice
+TM132: Ally Switch
+TM133: Amnesia
+TM134: Assurance
+TM135: Attract
+TM136: Avalanche
+TM137: Baton Pass
+TM138: Blaze Kick
+TM139: Bounce
+TM140: Brave Bird
+TM141: Breaking Swipe
+TM142: Brine
+TM143: Brutal Swing
+TM144: Bug Bite
+TM145: Bulldoze
+TM146: Charge
+TM147: Charm
+TM148: Confuse Ray
+TM149: Cosmic Power
+TM150: Crunch
+TM151: Curse
+TM152: Disarming Voice
+TM153: Dragon Dance
+TM154: Dragon Rage
+TM155: Draining Kiss
+TM156: Eerie Impulse
+TM157: Electric Terrain
+TM158: Encore
+TM159: Endure
+TM160: Fake Tears
+TM161: Feather Dance
+TM162: Fire Spin
+TM163: Flare Blitz
+TM164: Flash Cannon
+TM165: Focus Energy
+TM166: Future Sight
+TM167: Giga Drain
+TM168: Grass Knot
+TM169: Grassy Terrain
+TM170: Guard Swap
+TM171: Hard Press
+TM172: Haze
+TM173: Heat Crash
+TM174: Heat Wave
+TM175: Heavy Slam
+TM176: Helping Hand
+TM177: Hex
+TM178: High Horsepower
+TM179: Hyper Voice
+TM180: Icy Wind
+TM181: Imprison
+TM182: iron Defense
+TM183: Iron Head
+TM184: Leaf Blade
+TM185: Leech Life
+TM186: Low Sweep
+TM187: Magic Room
+TM188: Magical Leaf
+TM189: Mega Kick
+TM190: Mega Punch
+TM191: Megahorn
+TM192: Metal Claw
+TM193: Metal Sound
+TM194: Metronome
+TM195: Misty Explosion
+TM196: Misty Terrain
+TM197: Mud Shot
+TM198: Muddy Water
+TM199: Mud-Slap
+TM200: Mystical Fire
+TM201: Night Shade
+TM202: Outrage
+TM203: Pay Day
+TM204: Petal Blizzard
+TM205: Pin Missile
+TM206: Poison Jab
+TM207: Poison Tail
+TM208: Power Swap
+TM209: Power Whip
+TM210: Psybeam
+TM211: Psychic Terrain
+TM212: Psycho Cut
+TM213: Razor Shell
+TM214: Retaliate
+TM215: Revenge
+TM216: Reversal
+TM217: Rock Blast
+TM218: Rock Tomb
+TM219: Round
+TM220: Safeguard
+TM221: Sand Tomb
+TM222: Scary Face
+TM223: Scorching Sands
+TM224: Screech
+TM225: Smack Down
+TM226: Snore
+TM227: Speed Swap
+TM228: Spite
+TM229: Stomping Tantrum
+TM230: Stored Power
+TM231: Struggle Bug
+TM232: Super Fang
+TM233: Swift
+TM234: Tail Slap
+TM235: Take Down
+TM236: Tera Blast
+TM237: Triple Axel
+TM238: Uproar
+TM239: Vacuum Wave
+TM240: Venom Drench
+TM241: Venoshock
+TM242: Water Pulse
+TM243: Weather Ball
+TM244: Work Up
+TM245: X-Scissor
 x
 x
 x
