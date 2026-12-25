@@ -1115,7 +1115,87 @@ TM242: Water Pulse
 TM243: Weather Ball
 TM244: Work Up
 TM245: X-Scissor
-x
+TM246: Water Sport
+TM247: Mud Sport
+TM248: Thunder Punch
+TM249: Ice Punch
+TM250: Fire Punch
+TM251: Pounce
+TM252: Trailblaze
+TM253: Chilling Water
+TM254: Dragon Cheer
+TM255: Upper Hand
+TM256: Temper Flare
+TM257: Supercell Slam
+TM258: Psychic Noise
+TM259: Cut
+TM260: Skill Swap
+TM261: Entrainment
+TM262: Trick
+TM263: Fling
+TM264: Close Combat
+TM265: After You
+TM266: Waterfall
+TM267: Bug Buzz
+TM268: Land’s Wrath
+TM269: Synchronoise
+TM270: Stealth Rock
+TM271: Fiery Wrath
+TM272: Low Kick
+TM273: Thunderous Kick
+TM274: Beat Up
+TM275: Tailwind
+TM276: Double-Edge
+TM277: Tri Attack
+TM278: Heal Bell
+TM279: Foul Play
+TM280: Drill Run
+TM281: Dive
+TM282: Spikes
+TM283: Defog
+TM284: Purify
+TM285: Knock Off
+TM286: Signal Beam
+TM287: Phantom Force
+TM288: Lunge
+TM289: Shadow Force
+TM290: Growth
+TM291: Incinerate
+TM292: Recycle
+TM293: Rock Smash
+TM294: Instruct
+TM295: Sticky Web
+TM296: Power-Up Punch
+TM297: Moonblast
+TM298: Gunk Shot
+TM299: Darkest Lariat
+TM300: Flash
+TM301: Quash
+TM302: Focus Blast
+TM303: Nasty Plot
+TM304: Toxic Spikes
+TM305: Iron Tail
+TM306: Heal Pulse
+TM307: Surf
+TM308: Strength
+TM309: Swords Dance
+TM310: Sheer Cold
+TM311: Diamond Storm
+TM312: Rock Wrecker
+TM313: Psychic Fangs
+TM314: Focus Punch
+TM315: Worry Seed
+TM316: Role Play
+TM317: Rock Climb
+TM318: Self-Destruct
+TM319: Gravity
+TM320: Whirlpool
+TM321: Vital Throw
+TM322: Aqua Tail
+TM323: Explosion
+TM324: Superpower
+TM325: Glaciate
+TM326: Thistledown Bomb
 x
 x
 x

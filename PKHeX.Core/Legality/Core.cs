@@ -63,7 +63,7 @@ public static class Legal
 
     internal const int MaxSpeciesID_7_USUM = 1025;
     internal const int MaxMoveID_7_USUM = 919;
-    internal const int MaxItemID_7_USUM = 1116;
+    internal const int MaxItemID_7_USUM = 1197;
     internal const int MaxAbilityID_7_USUM = 324;
 
     internal const int MaxSpeciesID_7b = 809; // Melmetal
