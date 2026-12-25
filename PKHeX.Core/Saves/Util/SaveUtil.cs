@@ -83,7 +83,7 @@ public static class SaveUtil
     public const int SIZE_G8SWSH_3C = 0x18764A; // 1.0 -> 1.3
 
     public const int SIZE_G7GG = 0x100000;
-    public const int SIZE_G7USUM = 0x6CC00;
+    public const int SIZE_G7USUM = 0x6DC00;
     public const int SIZE_G7SM = 0x6BE00;
     public const int SIZE_G6XY = 0x65600;
     public const int SIZE_G6ORAS = 0x76000;

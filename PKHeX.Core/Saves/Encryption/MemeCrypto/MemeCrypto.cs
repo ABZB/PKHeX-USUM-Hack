@@ -158,7 +158,7 @@ public static class MemeCrypto
         var isUSUM = span.Length == SaveUtil.SIZE_G7USUM;
         var ChecksumTableOffset = span.Length - 0x200;
         var ChecksumSignatureLength = isUSUM ? 0x150 : 0x140;
-        var MemeCryptoOffset = (isUSUM ? 0x6C000 : 0x6BA00) + SaveFileSignatureOffset;
+        var MemeCryptoOffset = (isUSUM ? 0x6D000 : 0x6BA00) + SaveFileSignatureOffset;
 
         // data[0x80]. Region is initially zero when exporting (nothing set).
         // Store a SHA256[0x20] hash of checksums at [..0x20].

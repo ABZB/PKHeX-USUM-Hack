@@ -5,12 +5,12 @@ namespace PKHeX.Core;
 public sealed class MyItem7USUM : MyItem
 {
     private const int HeldItem = 0; // 427 (Case 0)
-    private const int KeyItem = HeldItem + (4 * 427); // 198 (Case 4)
-    private const int TMHM = KeyItem + (4 * 198); // 108 (Case 2)
-    private const int Medicine = TMHM + (4 * 108); // 60 (Case 1)
-    private const int Berry = Medicine + (4 * 60); // 67 (Case 3)
-    private const int ZCrystals = Berry + (4 * 67); // 35 (Case 5)
-    private const int BattleItems = ZCrystals + (4 * 35); // 11 (Case 6)
+    private const int KeyItem = HeldItem + (4 * 1024); // 384 (Case 4)
+    private const int TMHM = KeyItem + (4 * 384); // 256 (Case 2)
+    private const int Medicine = TMHM + (4 * 256); // 128 (Case 1)
+    private const int Berry = Medicine + (4 * 128); // 128 (Case 3)
+    private const int ZCrystals = Berry + (4 * 128); // 96 (Case 5)
+    private const int BattleItems = ZCrystals + (4 * 96); // 32 (Case 6)
 
     public MyItem7USUM(SaveFile SAV, int offset) : base(SAV) => Offset = offset;
 
